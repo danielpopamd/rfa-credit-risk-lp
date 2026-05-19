@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Cut bad debt and onboard faster with Red Flag Alert's real-time credit risk platform. Trusted by Kennedys, BDO, Kier, iwoca, Taylor Wessing, Azets and Sedulo." />
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="googlebot" content="noindex, nofollow" />
+<meta name="referrer" content="no-referrer" />
+<title>Red Flag Alert — Smarter Credit Decisions. Less Bad Debt. Faster Growth.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Red Flag Alert brand tokens — sourced from their live stylesheet */
+    --cream: #f8f7ee;          /* graphite-100 */
+    --cream-deep: #ddded8;     /* graphite-200 */
+    --cream-soft: #fafaf4;     /* graphite-50 */
+    --ink: #232c3e;            /* graphite-900 (brand-black) */
+    --ink-2: #3e4554;          /* graphite-800 */
+    --ink-3: #585f6a;          /* graphite-700 */
+    --gray-700: #585f6a;       /* graphite-700 */
+    --gray-500: #737880;       /* graphite-600 */
+    --gray-400: #8e9296;       /* graphite-500 */
+    --gray-200: #ddded8;       /* graphite-200 */
+    --gray-100: #f8f7ee;       /* graphite-100 */
+    --white: #FFFFFF;
+    --red: #d13255;            /* red-600 (brand-red) */
+    --red-dark: #af2e48;       /* red-700 */
+    --red-soft: rgba(209, 50, 85, 0.08);
+    --green-check: #049c8d;    /* teal-500 (brand-teal) */
+    --radius: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 24px 60px -20px rgba(35, 44, 62, 0.18);
+    --shadow-lg: 0 40px 80px -24px rgba(35, 44, 62, 0.28);
+    --max: 1200px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; height: auto; }
+  /* Prevent grid/flex children from blowing out at narrow widths */
+  .hero-grid > *, .mid-cta-grid > *, .cta-grid > *, .team-grid > * { min-width: 0; }
+  h1, h2, h3, p { overflow-wrap: break-word; }
+
+  h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; color: var(--ink); }
+  h1 { font-size: clamp(2.4rem, 5.2vw, 4.2rem); font-weight: 800; }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+  h3 { font-size: clamp(1.2rem, 2vw, 1.55rem); }
+  p { font-size: 1.05rem; color: var(--gray-700); }
+  a { color: inherit; text-decoration: none; }
+
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ===== NAV ===== */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(245, 241, 232, 0.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid rgba(14, 26, 51, 0.06);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px; max-width: var(--max); margin: 0 auto;
+  }
+  .logo { display: inline-flex; align-items: center; }
+  .logo img { height: 30px; width: auto; display: block; }
+  .nav-cta {
+    background: var(--ink); color: var(--cream-soft);
+    padding: 10px 18px; border-radius: 999px;
+    font-weight: 600; font-size: 0.92rem;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(14, 26, 51, 0.25); }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: var(--cream);
+    color: var(--ink);
+    padding: 72px 0 56px;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero::before {
+    content: ''; position: absolute;
+    top: -160px; right: -160px;
+    width: 520px; height: 520px;
+    background: radial-gradient(circle, rgba(215, 38, 56, 0.10), transparent 60%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--red-soft); color: var(--red);
+    padding: 8px 14px; border-radius: 999px;
+    font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em;
+    border: 1px solid rgba(215, 38, 56, 0.22);
+    margin-bottom: 22px;
+  }
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); box-shadow: 0 0 12px rgba(215,38,56,0.6); }
+  .hero h1 { margin-bottom: 22px; font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 1.12; }
+  .hero h1 .accent {
+    background: linear-gradient(180deg, transparent 62%, rgba(215,38,56,0.25) 62%, rgba(215,38,56,0.25) 92%, transparent 92%);
+    padding: 0 6px;
+  }
+  .hero p.lead {
+    font-size: 1.18rem; color: var(--gray-700);
+    max-width: 560px; margin-bottom: 30px;
+  }
+  .cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 28px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 26px; border-radius: 999px; font-weight: 600; font-size: 1rem;
+    cursor: pointer; transition: all .18s ease; border: none;
+  }
+  .btn-primary {
+    background: var(--red); color: var(--white);
+    box-shadow: 0 12px 28px -8px rgba(215,38,56,0.45);
+  }
+  .btn-primary:hover { transform: translateY(-2px); background: var(--red-dark); box-shadow: 0 16px 36px -10px rgba(215,38,56,0.6); }
+  .btn-ghost {
+    background: transparent; color: var(--ink);
+    border: 1px solid rgba(14, 26, 51, 0.25);
+  }
+  .btn-ghost:hover { background: rgba(14, 26, 51, 0.04); border-color: var(--ink); }
+
+  /* ===== BUTTONS WITH TEAM AVATARS ===== */
+  .btn-with-team {
+    display: inline-flex; align-items: center; justify-content: center;
+    gap: 14px; padding: 8px 8px 8px 24px;
+  }
+  .btn-with-team > span:first-child { line-height: 1; }
+  .btn-team-stack { display: inline-flex; align-items: center; flex-shrink: 0; }
+  .btn-team-stack img {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--ink);
+    margin-left: -12px;
+    background: var(--cream-deep);
+    box-shadow: 0 2px 4px rgba(35, 44, 62, 0.18);
+  }
+  .btn-team-stack img:first-child { margin-left: 0; }
+  /* On red primary button, use white border so the avatars pop against red */
+  .btn-primary.btn-with-team .btn-team-stack img { border-color: var(--white); }
+
+  .nav-cta.btn-with-team {
+    padding: 6px 6px 6px 18px;
+    gap: 12px;
+    line-height: 1;
+  }
+  .nav-cta.btn-with-team .btn-team-stack img {
+    width: 30px; height: 30px;
+    border: 2px solid var(--ink);
+    margin-left: -10px;
+  }
+  .nav-cta.btn-with-team .btn-team-stack img:first-child { margin-left: 0; }
+
+  @media (max-width: 560px) {
+    .nav-cta.btn-with-team { padding: 5px 5px 5px 14px; gap: 10px; font-size: 0.84rem; }
+    .nav-cta.btn-with-team .btn-team-stack img { width: 26px; height: 26px; }
+    .btn-with-team .btn-team-stack img { width: 30px; height: 30px; }
+  }
+
+  .hero-trust {
+    display: flex; align-items: center; gap: 18px;
+    color: var(--gray-700); font-size: 0.9rem;
+  }
+  .hero-trust .avatars { display: flex; }
+  .hero-trust .avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: linear-gradient(135deg, #0E1A33, #2A3A5E);
+    border: 2px solid var(--cream); margin-left: -10px;
+    display: grid; place-items: center; font-weight: 700; font-size: 0.78rem; color: var(--cream-soft);
+  }
+  .hero-trust .avatar:nth-child(2) { background: linear-gradient(135deg, #B81E2D, #D72638); }
+  .hero-trust .avatar:nth-child(3) { background: linear-gradient(135deg, #1B7A4A, #2A9E62); }
+  .hero-trust .avatar:nth-child(4) { background: linear-gradient(135deg, #2A3A5E, #1B2A4E); color: #FFD700; font-size: 0.7rem; }
+  .hero-trust .avatar:first-child { margin-left: 0; }
+  .star { color: #F5A623; letter-spacing: 1px; }
+
+  /* ===== HERO VIDEO CARD ===== */
+  .hero-visual {
+    display: block;
+    position: relative;
+    aspect-ratio: 4/3.2;
+    background: var(--ink);
+    border-radius: 20px;
+    border: 1px solid rgba(14, 26, 51, 0.12);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .hero-visual .poster {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-visual .video-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(14,26,51,0.15) 0%, rgba(14,26,51,0.55) 100%);
+    pointer-events: none;
+  }
+  .hero-visual .play-button {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 84px; height: 84px;
+    background: var(--red);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    box-shadow: 0 14px 34px -8px rgba(215,38,56,0.55), 0 0 0 12px rgba(255,255,255,0.18);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .hero-visual:hover .play-button { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 18px 40px -8px rgba(215,38,56,0.7), 0 0 0 14px rgba(255,255,255,0.22); }
+  .hero-visual .play-button svg { width: 28px; height: 28px; color: var(--white); margin-left: 4px; }
+  .hero-visual .video-pill {
+    position: absolute; top: 18px; left: 18px;
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(14,26,51,0.65);
+    backdrop-filter: blur(8px);
+    color: var(--cream-soft);
+    padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .hero-visual .video-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); animation: pulse 1.6s ease-in-out infinite; }
+  .hero-visual .video-caption {
+    position: absolute; bottom: 18px; left: 18px; right: 18px;
+    color: rgba(255,255,255,0.95);
+    font-size: 0.95rem; font-weight: 600;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  .hero-visual .video-caption small { display: block; font-weight: 400; color: rgba(255,255,255,0.75); font-size: 0.82rem; margin-top: 2px; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  /* video iframe when activated */
+  .hero-visual.playing .poster,
+  .hero-visual.playing .video-overlay,
+  .hero-visual.playing .play-button,
+  .hero-visual.playing .video-pill,
+  .hero-visual.playing .video-caption { display: none; }
+  .hero-visual iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  /* ===== LOGO STRIP ===== */
+  .logo-strip {
+    background: var(--cream-deep);
+    padding: 36px 0 40px;
+    color: var(--gray-500);
+    border-top: 1px solid rgba(14, 26, 51, 0.06);
+    border-bottom: 1px solid rgba(14, 26, 51, 0.06);
+  }
+  .logo-strip .label {
+    text-align: center; font-size: 0.82rem; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gray-500); margin-bottom: 22px; font-weight: 600;
+  }
+  .logos {
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 28px 36px;
+    align-items: center; justify-items: center;
+  }
+  .logos .client-logo {
+    max-height: 44px;
+    max-width: 140px;
+    width: auto; height: auto;
+    object-fit: contain;
+    opacity: 0.78;
+    transition: opacity .2s ease;
+    filter: grayscale(20%);
+  }
+  .logos .client-logo:hover { opacity: 1; filter: grayscale(0); }
+  @media (max-width: 960px) {
+    .logos { grid-template-columns: repeat(4, 1fr); gap: 24px 28px; }
+    .logos .client-logo { max-height: 38px; max-width: 120px; }
+  }
+  @media (max-width: 560px) {
+    .logos { grid-template-columns: repeat(3, 1fr); gap: 22px 18px; }
+    .logos .client-logo { max-height: 32px; max-width: 100px; }
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 88px 0; }
+  .section-eyebrow {
+    display: inline-block; font-size: 0.85rem; font-weight: 700;
+    color: var(--red); letter-spacing: 0.1em; text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .section-eyebrow.on-dark { color: var(--red); }
+  .section-head { max-width: 760px; margin: 0 auto 56px; text-align: center; }
+  .section-head h2 { margin-bottom: 14px; }
+  .section-head p { font-size: 1.12rem; color: var(--gray-500); }
+
+  /* ===== MID-PAGE CTA WITH EMBEDDED FORM ===== */
+  .mid-cta {
+    background: var(--cream-soft);
+    color: var(--ink);
+    padding: 72px 0 80px;
+    position: relative; overflow: hidden;
+    border-top: 4px solid var(--red);
+  }
+  .mid-cta::before {
+    content: ''; position: absolute;
+    top: -120px; right: -120px;
+    width: 460px; height: 460px;
+    background: radial-gradient(circle, rgba(215, 38, 56, 0.10), transparent 60%);
+    pointer-events: none;
+  }
+  .mid-cta-grid {
+    display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .mid-cta-text .eyebrow { background: var(--ink); color: var(--cream-soft); border-color: var(--ink); }
+  .mid-cta-text .eyebrow .dot { background: var(--red); box-shadow: 0 0 10px rgba(215,38,56,0.6); }
+  .mid-cta-text h3 {
+    color: var(--ink); font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+    margin-bottom: 14px; letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .mid-cta-text p { color: var(--gray-700); font-size: 1.04rem; margin-bottom: 22px; }
+  .mid-cta-bullets { list-style: none; }
+  .mid-cta-bullets li {
+    display: flex; align-items: center; gap: 12px;
+    color: var(--ink); font-size: 0.98rem; font-weight: 500; margin-bottom: 12px;
+  }
+  .mid-cta-bullets svg {
+    flex: 0 0 22px; height: 22px; width: 22px;
+    background: var(--red); color: var(--white);
+    border-radius: 50%; padding: 4px;
+  }
+
+  .mini-form {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 22px 22px 20px;
+    box-shadow: 0 30px 70px -20px rgba(14, 26, 51, 0.18);
+    border: 1px solid var(--gray-200);
+  }
+  .mini-form .mini-form-title {
+    font-family: 'Plus Jakarta Sans'; font-weight: 700;
+    color: var(--ink); font-size: 1.1rem;
+    margin-bottom: 4px; letter-spacing: -0.01em;
+  }
+  .mini-form .mini-form-sub {
+    color: var(--gray-500); font-size: 0.82rem; margin-bottom: 14px;
+  }
+  .mini-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+  .mini-form .field { display: flex; flex-direction: column; }
+  .mini-form .field.full { grid-column: 1 / -1; }
+  .mini-form label {
+    font-size: 0.75rem; font-weight: 600; color: var(--ink); margin-bottom: 4px;
+  }
+  .mini-form input, .mini-form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit; font-size: 0.9rem; color: var(--ink);
+    background: var(--white);
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .mini-form input:focus, .mini-form select:focus {
+    outline: none; border-color: var(--red);
+    box-shadow: 0 0 0 4px rgba(215,38,56,0.12);
+  }
+  .mini-form .btn-primary {
+    width: 100%; justify-content: center; padding: 12px 24px; margin-top: 6px;
+    font-size: 0.94rem;
+  }
+  .mini-form .form-fine { text-align: center; font-size: 0.72rem; color: var(--gray-400); margin-top: 10px; line-height: 1.4; }
+  .mini-form .form-fine a { color: var(--red); text-decoration: underline; }
+
+  @media (max-width: 960px) {
+    .mid-cta-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+  @media (max-width: 560px) {
+    .mini-form .form-row { grid-template-columns: 1fr; }
+    .mini-form { padding: 24px; }
+  }
+
+  /* ===== PAIN ===== */
+  .pain { background: var(--cream); }
+  .pain-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .pain-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    border: 1px solid var(--gray-200);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .pain-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .pain-card .num {
+    font-family: 'Plus Jakarta Sans'; font-size: 2.8rem; font-weight: 800;
+    color: var(--red); margin-bottom: 8px; letter-spacing: -0.03em; line-height: 1;
+  }
+  .pain-card .num .unit { font-size: 1.1rem; color: var(--gray-500); font-weight: 600; margin-left: 4px; }
+  .pain-card h3 { margin-bottom: 10px; font-size: 1.15rem; }
+  .pain-card p { font-size: 0.96rem; color: var(--gray-500); }
+
+  /* ===== HOW IT WORKS ===== */
+  .how { background: var(--cream-soft); }
+  .how-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  .how-card {
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    position: relative;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .how-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: rgba(215, 38, 56, 0.4); }
+  .step-num {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--ink); color: var(--red);
+    display: grid; place-items: center;
+    font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 1.1rem;
+    margin-bottom: 18px;
+  }
+  .how-card h3 { margin-bottom: 10px; }
+  .how-card p { font-size: 0.98rem; }
+
+  /* ===== FEATURES ===== */
+  .features { background: var(--ink); color: var(--cream-soft); }
+  .features .section-head h2 { color: var(--cream-soft); }
+  .features .section-head p { color: rgba(255,255,255,0.7); }
+  .features .section-eyebrow { color: var(--red); }
+  .features-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+  }
+  .feature-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+    padding: 32px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .feature-card:hover { border-color: rgba(215, 38, 56, 0.4); background: rgba(255,255,255,0.05); }
+  .feature-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    background: var(--red-soft); color: var(--red);
+    display: grid; place-items: center;
+    margin-bottom: 18px;
+    border: 1px solid rgba(215, 38, 56, 0.3);
+  }
+  .feature-card h3 { color: var(--cream-soft); margin-bottom: 10px; }
+  .feature-card p { color: rgba(255,255,255,0.72); }
+
+  /* ===== STATS BANNER ===== */
+  .stats-banner {
+    background: var(--red); color: var(--white);
+    padding: 64px 0;
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center;
+  }
+  .stat-big .v {
+    font-family: 'Plus Jakarta Sans'; font-size: clamp(2.4rem, 4vw, 3.6rem);
+    font-weight: 800; line-height: 1; letter-spacing: -0.03em; color: var(--white);
+  }
+  .stat-big .l { font-size: 0.96rem; color: rgba(255,255,255,0.9); margin-top: 8px; font-weight: 500; }
+
+  /* ===== TESTIMONIAL ===== */
+  .testimonial-section { background: var(--cream-deep); padding: 88px 0; }
+  .testimonial-section .section-head { margin-bottom: 40px; }
+  .testimonial-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+  }
+  .testimonial-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    border: 1px solid var(--gray-200);
+    padding: 28px 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .testimonial-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: rgba(215, 38, 56, 0.4); }
+  .testimonial-card .quote {
+    font-family: 'Plus Jakarta Sans';
+    font-size: 1.02rem; line-height: 1.55; color: var(--ink);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  .testimonial-card .quote::before { content: '\201C'; color: var(--red); font-size: 2rem; line-height: 0; margin-right: 3px; vertical-align: -0.2em; font-weight: 700; }
+  .testimonial-card .meta {
+    display: flex; align-items: center; gap: 12px;
+    padding-top: 16px; border-top: 1px solid var(--gray-200);
+  }
+  .testimonial-card .badge {
+    width: 44px; height: 44px; flex: 0 0 44px;
+    background: var(--ink); color: var(--red);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 0.82rem;
+  }
+  .testimonial-card .meta-text .name { font-weight: 700; color: var(--ink); font-size: 0.96rem; line-height: 1.2; }
+  .testimonial-card .meta-text .role { color: var(--gray-500); font-size: 0.84rem; margin-top: 3px; }
+
+  /* ===== TEAM ===== */
+  .team-section { background: var(--cream-soft); padding: 88px 0; }
+  .team-grid {
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: center;
+  }
+  .team-text h2 { margin-bottom: 14px; }
+  .team-text p { color: var(--gray-700); font-size: 1.06rem; margin-bottom: 18px; }
+  .team-quote {
+    border-left: 3px solid var(--red);
+    padding: 8px 0 8px 18px;
+    font-style: italic; color: var(--ink);
+    font-size: 1.02rem; line-height: 1.55;
+    margin-top: 20px;
+  }
+  .team-faces {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+  }
+  .team-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 18px 14px 16px;
+    text-align: center;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .team-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: rgba(215, 38, 56, 0.4); }
+  .team-card img {
+    width: 84px; height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--cream-deep);
+    margin-bottom: 12px;
+    background: var(--cream-deep);
+  }
+  .team-card .name {
+    font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 0.96rem;
+    color: var(--ink); line-height: 1.2; margin-bottom: 3px;
+  }
+  .team-card .role { font-size: 0.82rem; color: var(--gray-500); }
+  .team-card.spans-2 { grid-column: span 2; display: flex; align-items: center; gap: 16px; text-align: left; padding: 18px 20px; }
+  .team-card.spans-2 img { width: 64px; height: 64px; margin-bottom: 0; flex: 0 0 64px; }
+  @media (max-width: 960px) {
+    .team-grid { grid-template-columns: 1fr; gap: 32px; }
+    .team-faces { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .team-faces { grid-template-columns: repeat(2, 1fr); }
+    .team-card.spans-2 { grid-column: span 2; }
+  }
+
+  /* ===== FORM TEAM TRUST ROW ===== */
+  .form-team-trust {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 14px;
+    background: var(--cream-soft);
+    border-radius: 10px;
+    margin-bottom: 16px;
+  }
+  .form-team-trust .stack { display: flex; }
+  .form-team-trust .stack img {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--white);
+    margin-left: -8px;
+    box-shadow: 0 2px 4px rgba(14, 26, 51, 0.1);
+  }
+  .form-team-trust .stack img:first-child { margin-left: 0; }
+  .form-team-trust .copy {
+    font-size: 0.82rem; color: var(--gray-700);
+    line-height: 1.35;
+  }
+  .form-team-trust .copy strong { color: var(--ink); font-weight: 700; }
+
+  /* ===== PHONE COUNTRY SPLIT ===== */
+  .phone-group { display: grid; grid-template-columns: 110px 1fr; gap: 8px; }
+  .phone-group select, .phone-group input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit; font-size: 0.92rem; color: var(--ink);
+    background: var(--white);
+  }
+  .phone-group select:focus, .phone-group input:focus {
+    outline: none; border-color: var(--red);
+    box-shadow: 0 0 0 4px rgba(215,38,56,0.12);
+  }
+
+  /* ===== COMPARISON ===== */
+  .compare-section { background: var(--cream); }
+  .compare-table {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+    max-width: 960px; margin: 0 auto;
+    box-shadow: var(--shadow);
+  }
+  .compare-row {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .compare-row:last-child { border-bottom: none; }
+  .compare-row > div { padding: 20px 24px; display: flex; align-items: center; font-size: 0.96rem; }
+  .compare-row.head { background: var(--ink); color: var(--cream-soft); font-weight: 600; font-size: 0.95rem; }
+  .compare-row.head .col-rfa { background: var(--red); color: var(--white); font-weight: 700; }
+  .compare-row .col-rfa { background: rgba(215, 38, 56, 0.06); color: var(--ink); font-weight: 600; }
+  .compare-row .col-feature { font-weight: 600; color: var(--ink); }
+  .compare-row .col-other { color: var(--gray-500); }
+  .check { color: var(--green-check); margin-right: 8px; font-weight: 700; }
+  .x { color: #B81E2D; margin-right: 8px; font-weight: 700; }
+
+  /* ===== FAQ ===== */
+  .faq-section { background: var(--cream-soft); }
+  .faq-wrap { max-width: 820px; margin: 0 auto; }
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .faq-item summary {
+    padding: 22px 26px;
+    font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 1.06rem;
+    color: var(--ink); cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    list-style: none;
+    gap: 16px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+'; color: var(--red); font-size: 1.6rem; font-weight: 400;
+    transition: transform .2s ease; flex: 0 0 auto;
+  }
+  .faq-item[open] summary::after { content: '−'; }
+  .faq-item .faq-body { padding: 0 26px 22px; color: var(--gray-500); }
+
+  /* ===== BOTTOM CTA / FULL FORM ===== */
+  .cta {
+    background: linear-gradient(135deg, var(--ink) 0%, #16264E 100%);
+    color: var(--cream-soft);
+    position: relative; overflow: hidden;
+  }
+  .cta::before {
+    content: ''; position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(215, 38, 56, 0.20), transparent 60%);
+    pointer-events: none;
+  }
+  .cta-grid {
+    display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .cta .eyebrow { background: rgba(215, 38, 56, 0.18); color: var(--red); border-color: rgba(215, 38, 56, 0.35); }
+  .cta h2 { color: var(--cream-soft); margin-bottom: 18px; }
+  .cta h2 .accent {
+    background: linear-gradient(180deg, transparent 62%, rgba(215,38,56,0.45) 62%, rgba(215,38,56,0.45) 92%, transparent 92%);
+    padding: 0 6px;
+  }
+  .cta p.lead { color: rgba(255,255,255,0.82); font-size: 1.1rem; margin-bottom: 28px; }
+  .cta-bullets { list-style: none; margin-bottom: 28px; }
+  .cta-bullets li {
+    display: flex; align-items: flex-start; gap: 12px;
+    color: rgba(255,255,255,0.92); font-size: 1rem; margin-bottom: 12px;
+  }
+  .cta-bullets svg { flex: 0 0 22px; color: var(--red); margin-top: 2px; }
+
+  .form-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--shadow-lg);
+  }
+  .form-card h3 { color: var(--ink); margin-bottom: 6px; font-size: 1.5rem; }
+  .form-card .form-sub { color: var(--gray-500); font-size: 0.96rem; margin-bottom: 22px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .field { display: flex; flex-direction: column; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: 0.84rem; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit; font-size: 0.96rem; color: var(--ink);
+    transition: border-color .15s ease, box-shadow .15s ease;
+    background: var(--white);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none; border-color: var(--red);
+    box-shadow: 0 0 0 4px rgba(215,38,56,0.12);
+  }
+  .form-card .btn-primary { width: 100%; justify-content: center; margin-top: 8px; padding: 16px 24px; }
+  .form-fine { text-align: center; font-size: 0.82rem; color: var(--gray-400); margin-top: 14px; }
+  .form-fine a { color: var(--red); text-decoration: underline; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--ink); color: rgba(255,255,255,0.65);
+    padding: 48px 0 32px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-inner {
+    display: flex; flex-direction: column; align-items: center; gap: 16px;
+    text-align: center;
+  }
+  .footer-inner .logo img { height: 28px; filter: brightness(0) invert(1) opacity(0.9); }
+  .footer-inner .links { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+  .footer-inner .links a:hover { color: var(--red); }
+  .footer-inner .copy { font-size: 0.86rem; }
+  .footer-inner .certs { display: flex; gap: 12px; align-items: center; color: var(--gray-400); font-size: 0.82rem; margin-top: 4px; }
+  .footer-inner .cert-pill { padding: 4px 10px; border: 1px solid rgba(255,255,255,0.2); border-radius: 999px; font-weight: 600; color: rgba(255,255,255,0.8); }
+
+  /* ===== RESPONSIVE ===== */
+  /* Tablet (≤1024px) — preserve 2-col where it fits, ease tight gaps */
+  @media (max-width: 1024px) {
+    .hero-grid { gap: 40px; }
+    .features-grid { gap: 20px; }
+    .pain-grid, .how-grid { gap: 18px; }
+    .logos { grid-template-columns: repeat(7, 1fr); gap: 22px 24px; }
+  }
+
+  /* Tablet portrait (≤960px) — most grids collapse */
+  @media (max-width: 960px) {
+    section { padding: 64px 0; }
+    .hero { padding: 48px 0 40px; }
+    .hero-grid, .cta-grid { grid-template-columns: 1fr; gap: 40px; }
+    .mid-cta-grid { grid-template-columns: 1fr; gap: 32px; }
+    .team-grid { grid-template-columns: 1fr; gap: 32px; }
+    .pain-grid, .how-grid, .features-grid, .stats-grid, .testimonial-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+    .compare-row { grid-template-columns: 1.4fr 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr 1fr; }
+    .logos { grid-template-columns: repeat(4, 1fr); gap: 24px 28px; }
+    .nav-cta.btn-with-team { padding: 5px 5px 5px 14px; gap: 10px; font-size: 0.86rem; }
+    .nav-cta.btn-with-team .btn-team-stack img { width: 26px; height: 26px; }
+    /* Bottom CTA form fits naturally when CTA grid collapses */
+    #form-thanks { grid-column: 1 / -1 !important; }
+  }
+
+  /* Phone landscape / large mobile (≤640px) */
+  @media (max-width: 640px) {
+    .pain-grid, .features-grid, .testimonial-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Phone portrait (≤560px) — single column for almost everything */
+  @media (max-width: 560px) {
+    .container { padding: 0 18px; }
+    section { padding: 56px 0; }
+    .nav-inner { padding: 12px 18px; }
+    .logo img { height: 26px; }
+    .hero { padding: 40px 0 32px; }
+    .hero-trust { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .hero-trust .avatars .avatar { width: 32px; height: 32px; font-size: 0.72rem; }
+    .hero-visual { aspect-ratio: 16/10; }
+    .hero-visual .play-button { width: 64px; height: 64px; }
+    .hero-visual .play-button svg { width: 22px; height: 22px; }
+    .cta-row .btn { width: 100%; justify-content: center; }
+    .cta-row .btn-with-team { padding-left: 18px; }
+
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .stat-big .v { font-size: 2.2rem; }
+    .how-grid, .features-grid, .pain-grid { grid-template-columns: 1fr; }
+
+    .compare-row { grid-template-columns: 1fr; }
+    .compare-row > div { padding: 12px 16px; }
+    .compare-row.head { display: none; }
+    .compare-row .col-feature { font-weight: 700; padding-top: 18px; }
+    .compare-row .col-rfa::before { content: 'Red Flag Alert: '; font-weight: 700; }
+    .compare-row .col-other::before { content: 'Legacy bureaus: '; font-weight: 700; color: var(--ink); }
+
+    .form-card { padding: 22px; }
+    .form-row { grid-template-columns: 1fr; }
+    .mini-form { padding: 18px; }
+    .mini-form .form-row { grid-template-columns: 1fr; }
+    .phone-group { grid-template-columns: 100px 1fr; }
+
+    .nav-cta.btn-with-team { padding: 5px 5px 5px 12px; gap: 8px; font-size: 0.82rem; }
+    .nav-cta.btn-with-team .btn-team-stack img { width: 24px; height: 24px; margin-left: -8px; }
+
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .testimonial-card { padding: 22px; }
+
+    .team-faces { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .team-card { padding: 14px 10px 12px; }
+    .team-card img { width: 70px; height: 70px; }
+    .team-card.spans-2 { grid-column: span 2; flex-direction: column; text-align: center; gap: 10px; }
+    .team-card.spans-2 img { width: 56px; height: 56px; }
+
+    .form-team-trust { padding: 10px 12px; gap: 10px; }
+    .form-team-trust .stack img { width: 30px; height: 30px; margin-left: -7px; }
+    .form-team-trust .copy { font-size: 0.78rem; }
+
+    .footer-inner .links { gap: 14px; font-size: 0.88rem; }
+    .footer-inner .certs { flex-wrap: wrap; justify-content: center; }
+  }
+
+  /* Tiny phones (≤380px) — drop avatars from nav so the button fits */
+  @media (max-width: 380px) {
+    .nav-cta.btn-with-team .btn-team-stack { display: none; }
+    .nav-cta.btn-with-team { padding: 8px 14px; }
+    .stats-grid { grid-template-columns: 1fr; }
+    .logos { grid-template-columns: repeat(3, 1fr); gap: 18px 14px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Red Flag Alert">
+      <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67ab7c5d1af0141539d118ec_rfa-logo-inline-colour-dark-RGB.svg" alt="Red Flag Alert" />
+    </a>
+    <a href="#talk-to-expert" class="nav-cta btn-with-team">
+      <span>Talk to an expert</span>
+      <span class="btn-team-stack">
+        <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fbb72dcbb07b648cc_marc-williams-headshot.avif" alt="Marc Williams" />
+        <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44f565cf043fe01da9a_rebecca-birt-headshot.avif" alt="Rebecca Birt" />
+        <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fd8bb900a3e8dcf44_richard-west-headshot.avif" alt="Richard West" />
+      </span>
+    </a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Credit Risk Platform · UK</span>
+        <h1>See bad debt coming <span class="accent">weeks before</span> it hits your P&amp;L.</h1>
+        <p class="lead">
+          Red Flag Alert gives credit, finance and compliance teams real-time risk signals on every UK business — so you can extend credit with confidence, cut bad debt, and onboard customers in minutes, not days.
+        </p>
+        <div class="cta-row">
+          <a href="#talk-to-expert" class="btn btn-primary btn-with-team">
+            <span>Talk to an expert</span>
+            <span class="btn-team-stack">
+              <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fbb72dcbb07b648cc_marc-williams-headshot.avif" alt="Marc Williams" />
+              <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44f565cf043fe01da9a_rebecca-birt-headshot.avif" alt="Rebecca Birt" />
+              <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fd8bb900a3e8dcf44_richard-west-headshot.avif" alt="Richard West" />
+            </span>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <div class="avatar">KE</div>
+            <div class="avatar">BD</div>
+            <div class="avatar">KR</div>
+            <div class="avatar">IW</div>
+          </div>
+          <div>
+            <div><span class="star">★★★★★</span> Trusted by Kennedys, BDO, Kier,</div>
+            <div>iwoca, Taylor Wessing, Azets &amp; Sedulo</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero product video — opens on YouTube (embedding disabled by channel) -->
+      <a class="hero-visual" id="hero-video"
+         href="https://www.youtube.com/watch?v=oOnsnPbz6yc"
+         target="_blank" rel="noopener"
+         aria-label="Watch the Red Flag Alert overview on YouTube">
+        <img class="poster"
+             src="https://img.youtube.com/vi/oOnsnPbz6yc/maxresdefault.jpg"
+             alt="Red Flag Alert — see the platform in action" />
+        <div class="video-overlay"></div>
+        <span class="video-pill"><span class="dot"></span> Watch overview</span>
+        <span class="play-button" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <div class="video-caption">
+          See Red Flag Alert in action
+          <small>Live credit data · 85+ monitoring signals · automated workflows</small>
+        </div>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== LOGO STRIP ===================== -->
+<section class="logo-strip" style="padding-top: 36px; padding-bottom: 44px;">
+  <div class="container">
+    <div class="label">Trusted by leading UK firms across legal, financial services, construction &amp; accountancy</div>
+    <div class="logos">
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67efeb16f2d716b53b1f9db6_kennedys-logo.svg" alt="Kennedys" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67efb77334a3b874010cbdf4_BDO-logo.svg" alt="BDO" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67eea85bfd28cd94e9c37cb5_d7d1b9f8090c1c6d4da8b51e12c7e2cb_kier-logo-col.svg" alt="Kier" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67efc3bd7f7cbe628d79c009_iwoca-coral-logo.svg" alt="iwoca" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67ef93c3de9af6f33927267a_taylorwessingcolour.svg" alt="Taylor Wessing" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67efb67ca75dcb729ede4d42_001d84ef36a658fac068e2e3c32e5fcd_azets-logo-1.svg" alt="Azets" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/67bc5cdbea18bf8da2d5f943/69b04c9e696167387e45947b_sedulo-logo.svg" alt="Sedulo" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MID-PAGE CTA (PRIMARY CONVERSION ZONE) ===================== -->
+<section class="mid-cta" id="talk-to-expert">
+  <div class="container">
+    <div class="mid-cta-grid">
+      <div class="mid-cta-text">
+        <span class="eyebrow"><span class="dot"></span> Talk to an expert</span>
+        <h3>Get a live walkthrough on <span style="background: linear-gradient(180deg, transparent 62%, rgba(215,38,56,0.25) 62%, rgba(215,38,56,0.25) 92%, transparent 92%); padding: 0 4px;">your highest-risk accounts</span>.</h3>
+        <p>Tell us your top 3 customers or suppliers — we'll pull their live RFA risk profile on the call and show exactly what you'd see in your inbox the day before they hit trouble.</p>
+        <ul class="mid-cta-bullets">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> 20-minute working demo on your real ledger</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> ROI modelled to your typical exposure</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> No commitment — written summary included</li>
+        </ul>
+      </div>
+
+      <form class="mini-form" name="rfa-credit-mid" method="POST" action="#"
+            onsubmit="event.preventDefault(); document.getElementById('mini-thanks').style.display='block'; this.style.display='none';">
+
+        <div class="form-team-trust">
+          <div class="stack">
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fbb72dcbb07b648cc_marc-williams-headshot.avif" alt="Marc Williams" />
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44f565cf043fe01da9a_rebecca-birt-headshot.avif" alt="Rebecca Birt" />
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fd8bb900a3e8dcf44_richard-west-headshot.avif" alt="Richard West" />
+          </div>
+          <div class="copy">You'll talk to <strong>Marc, Rebecca or one of our team</strong> — real risk experts, not a chatbot.</div>
+        </div>
+
+        <div class="mini-form-title">Talk to an expert today</div>
+        <div class="mini-form-sub">All fields marked with an asterisk (*) are required.</div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="mini-firstName">First Name*</label>
+            <input type="text" id="mini-firstName" name="firstName" required autocomplete="given-name" placeholder="Jane" />
+          </div>
+          <div class="field">
+            <label for="mini-lastName">Last Name*</label>
+            <input type="text" id="mini-lastName" name="lastName" required autocomplete="family-name" placeholder="Smith" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="mini-company">Company Name*</label>
+            <input type="text" id="mini-company" name="company" required autocomplete="organization" placeholder="Company Name" />
+          </div>
+          <div class="field">
+            <label for="mini-phone">Phone Number*</label>
+            <div class="phone-group">
+              <select id="mini-phone-country" name="phoneCountry" required>
+                <option value="+44">UK +44</option>
+                <option value="+1">US +1</option>
+                <option value="+353">IE +353</option>
+                <option value="+33">FR +33</option>
+                <option value="+49">DE +49</option>
+                <option value="+34">ES +34</option>
+                <option value="+39">IT +39</option>
+                <option value="+31">NL +31</option>
+                <option value="+61">AU +61</option>
+                <option value="other">Other</option>
+              </select>
+              <input type="tel" id="mini-phone" name="phone" required autocomplete="tel" placeholder="7700 900000" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="mini-email">Email*</label>
+            <input type="email" id="mini-email" name="email" required autocomplete="email" placeholder="jane.smith@company.com" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Talk to an expert →</button>
+        <div class="form-fine">By submitting you agree to our <a href="https://www.redflagalert.com/privacy-policy">Privacy Policy</a>. We never share your data.</div>
+      </form>
+
+      <div id="mini-thanks" style="display:none; background: var(--white); border-radius: 16px; padding: 36px 28px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--gray-200);">
+        <div style="width: 56px; height: 56px; background: var(--red); border-radius: 50%; margin: 0 auto 14px; display: grid; place-items: center;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" width="28" height="28"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div style="font-family: 'Plus Jakarta Sans'; font-weight: 700; font-size: 1.2rem; color: var(--ink); margin-bottom: 8px;">Thanks — request received.</div>
+        <div style="color: var(--gray-500); font-size: 0.94rem;">A Red Flag Alert specialist will be in touch within one business day to schedule your call.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PAIN ===================== -->
+<section class="pain">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">The hidden cost of blind credit decisions</span>
+      <h2>Every late warning is a margin call you didn't have to take.</h2>
+      <p>When credit data is stale, scattered across bureaus, or only checked at onboarding, distress shows up in your aged debtors report — not your inbox. Here's what that costs UK businesses every year:</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="num">£32bn</div>
+        <h3>Lost to UK business insolvencies annually</h3>
+        <p>Most of it absorbed by suppliers and creditors who didn't see the warning signs in time. Late filings, CCJs and winding-up petitions almost always appear weeks before formal insolvency.</p>
+      </div>
+      <div class="pain-card">
+        <div class="num">5<span class="unit">weeks</span></div>
+        <h3>Typical detection lag on customer distress</h3>
+        <p>Most credit teams find out a key customer is in trouble when the invoice goes unpaid. By then, recovery options are limited and exposure is already locked in.</p>
+      </div>
+      <div class="pain-card">
+        <div class="num">£250k<span class="unit">+</span></div>
+        <h3>Average write-off per mid-market default</h3>
+        <p>One unmonitored customer can wipe out a quarter of margin. Real-time monitoring across your full ledger pays for itself on the first prevented loss.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="how" id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">How Red Flag Alert works</span>
+      <h2>From application to ongoing monitoring — one platform, three steps.</h2>
+      <p>No more juggling Creditsafe, Companies House, and three spreadsheets. RFA gives credit, finance and compliance one source of truth on every UK business.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="step-num">01</div>
+        <h3>Check before you commit</h3>
+        <p>Get a detailed financial risk assessment of any UK business — current credit score, maximum credit limit, full company history, UBOs and PSCs — before extending a single pound of credit.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">02</div>
+        <h3>Monitor 85+ risk signals in real time</h3>
+        <p>CCJs, winding-up petitions, bad debt, director changes and early insolvency indicators — instant alerts the moment they hit, so you know a company's health before they do.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">03</div>
+        <h3>Act inside the systems you already use</h3>
+        <p>Push credit signals straight into HubSpot, Salesforce, Dynamics, Sage, Zoho or Pipedrive. Set credit limits, tighten terms, or trigger Automate workflows — without leaving your CRM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow on-dark">What's inside the Credit Risk Platform</span>
+      <h2>Built for credit, finance and compliance leaders carrying the bad-debt risk.</h2>
+      <p>Designed for mid-market and enterprise teams in financial services, legal, construction and accountancy who need answers — not another data feed to integrate.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+        <h3>Company credit data</h3>
+        <p>Live credit scores, maximum credit limits and full company history on every UK business — with instant alerts on any change before it impacts you.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
+        <h3>Real-time business monitoring</h3>
+        <p>Over 85 data points monitored continuously — CCJs, winding-up petitions, bad debt and early insolvency warning signs — so you spot distress before everyone else.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/></svg></div>
+        <h3>KYB + UBO/PSC analysis</h3>
+        <p>Verify the legitimacy of any company including its full group structure and ownership — Ultimate Beneficial Owners and Persons with Significant Control down to 0.01%.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <h3>International &amp; consumer credit</h3>
+        <p>Operate globally with detailed credit and financial data on companies worldwide, plus comprehensive consumer credit reports from multiple reputable sources.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M4 6h16M4 18h10"/></svg></div>
+        <h3>Automated onboarding workflows</h3>
+        <p>Replace manual data entry and unsynchronised processes with branded, automated workflows that run credit checks end-to-end in minutes — fully compliant by default.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18 22 12 16 6"/><path d="M8 6 2 12 8 18"/></svg></div>
+        <h3>Native CRM &amp; accounting integrations</h3>
+        <p>HubSpot, Salesforce, Microsoft Dynamics, Zoho, Pipedrive and Sage — credit risk signals live directly inside the systems your teams already work in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATS BANNER ===================== -->
+<section class="stats-banner">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-big"><div class="v">85+</div><div class="l">risk data points monitored in real time</div></div>
+      <div class="stat-big"><div class="v">16,000+</div><div class="l">global ID types verified for IDV/KYB</div></div>
+      <div class="stat-big"><div class="v">6</div><div class="l">native CRM &amp; accounting integrations</div></div>
+      <div class="stat-big"><div class="v">ISO<br>27001</div><div class="l">information security certified</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonial-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">In their own words</span>
+      <h2>What credit and finance leaders say about Red Flag Alert.</h2>
+    </div>
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+        <div class="quote">We've been working with Red Flag now for the last five years in what's been a very, very steep growth journey for us — and it's been a very, very valuable partner.</div>
+        <div class="meta">
+          <div class="badge">PC</div>
+          <div class="meta-text">
+            <div class="name">Paul Cheetham-Karcz</div>
+            <div class="role">Founder &amp; Managing Partner, Sedulo</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote">Red Flag Alert gives you the insights you need to measure business distress, identify opportunities, and build trust with your clients.</div>
+        <div class="meta">
+          <div class="badge">IS</div>
+          <div class="meta-text">
+            <div class="name">Ian Stanley</div>
+            <div class="role">National Head of PR, Begbies Traynor</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MEET THE TEAM ===================== -->
+<section class="team-section">
+  <div class="container">
+    <div class="team-grid">
+      <div class="team-text">
+        <span class="section-eyebrow">Meet the team behind the platform</span>
+        <h2>Real risk experts. Not a chatbot.</h2>
+        <p>Behind Red Flag Alert is a team of risk experts, data specialists and product developers — sharing a practical mindset: solve real problems and create tools people actually use.</p>
+        <p>When you book a call, you'll speak to someone who lives and breathes UK credit risk every day.</p>
+        <div class="team-quote">
+          "Risk decisions should be simple, not stressful. We give you clear, timely information so you can say yes to the right customers and no to the wrong ones."
+        </div>
+      </div>
+      <div class="team-faces">
+        <div class="team-card">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fd8bb900a3e8dcf44_richard-west-headshot.avif" alt="Richard West" loading="lazy" />
+          <div class="name">Richard West</div>
+          <div class="role">CEO</div>
+        </div>
+        <div class="team-card">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69fb174cf58eb749c56809c0_mark-halstead-headshot.avif" alt="Mark Halstead" loading="lazy" />
+          <div class="name">Mark Halstead</div>
+          <div class="role">Co-Founder</div>
+        </div>
+        <div class="team-card">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fbb72dcbb07b648cc_marc-williams-headshot.avif" alt="Marc Williams" loading="lazy" />
+          <div class="name">Marc Williams</div>
+          <div class="role">CRO</div>
+        </div>
+        <div class="team-card">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44f565cf043fe01da9a_rebecca-birt-headshot.avif" alt="Rebecca Birt" loading="lazy" />
+          <div class="name">Rebecca Birt</div>
+          <div class="role">CFO</div>
+        </div>
+        <div class="team-card">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fc42bd9c2d309ffab_david-watts-headshot.avif" alt="David Watts" loading="lazy" />
+          <div class="name">David Watts</div>
+          <div class="role">CTO</div>
+        </div>
+        <div class="team-card spans-2">
+          <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9e759d37e3842d7a7ccfe_6844b3430ee0b5b0ded7c37a987075f7_about-team-images.avif" alt="Red Flag Alert team" loading="lazy" />
+          <div>
+            <div class="name">+ the wider RFA team</div>
+            <div class="role">Risk experts, data specialists &amp; engineers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPARISON ===================== -->
+<section class="compare-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Why Red Flag Alert, not legacy bureaus</span>
+      <h2>One platform replaces the patchwork — at a fraction of the cost.</h2>
+    </div>
+    <div class="compare-table">
+      <div class="compare-row head">
+        <div class="col-feature">Capability</div>
+        <div class="col-other">Creditsafe / D&amp;B / Experian</div>
+        <div class="col-rfa">Red Flag Alert</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Credit risk + AML + KYB + IDV</div>
+        <div class="col-other"><span class="x">✕</span> Separate products, multiple APIs</div>
+        <div class="col-rfa"><span class="check">✓</span> One integrated platform</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Time to detect customer distress</div>
+        <div class="col-other"><span class="x">✕</span> Weekly checks, manual review</div>
+        <div class="col-rfa"><span class="check">✓</span> Real-time push alerts</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">UBO / PSC analysis</div>
+        <div class="col-other"><span class="x">✕</span> Partial, often surface-level</div>
+        <div class="col-rfa"><span class="check">✓</span> Full structure down to 0.01%</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Vertical-specific solutions</div>
+        <div class="col-other"><span class="x">✕</span> Generic across all sectors</div>
+        <div class="col-rfa"><span class="check">✓</span> Built for legal, FS, construction, accountancy</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Implementation speed</div>
+        <div class="col-other"><span class="x">✕</span> Months, IT-heavy</div>
+        <div class="col-rfa"><span class="check">✓</span> Live in weeks, plug-in CRM integrations</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Onboarding automation</div>
+        <div class="col-other"><span class="x">✕</span> Manual workflows, separate tools</div>
+        <div class="col-rfa"><span class="check">✓</span> Branded, automated, end-to-end</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Common questions</span>
+      <h2>Everything credit, finance and compliance teams ask first.</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq-item" open>
+        <summary>How quickly can we be live on Red Flag Alert?</summary>
+        <div class="faq-body">Most clients are live within 2–4 weeks. We start with your highest-risk accounts to prove value, then roll out monitoring across your full ledger. CRM integrations (HubSpot, Salesforce, Dynamics, Sage) are usually live within the first week.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How often is the financial data updated?</summary>
+        <div class="faq-body">We have some of the fastest data feeds in the market — many signals are updated in real time, including CCJs, winding-up petitions and director changes. You always make decisions on the most up-to-date picture available on a UK business.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How is Red Flag Alert different from Creditsafe, D&amp;B or Experian?</summary>
+        <div class="faq-body">Legacy bureaus require you to stitch together separate products for credit risk, KYB, AML and IDV — each with its own API. Red Flag Alert is one integrated platform built specifically for UK mid-market and enterprise teams, with vertical-specific solutions for legal, financial services, construction and accountancy.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I run KYB and AML alongside credit risk?</summary>
+        <div class="faq-body">Yes. The Credit Risk product covers credit checks, KYB and UBO/PSC analysis natively. For full AML — including 16,000+ ID types verified, PEPs / Sanctions / Adverse Media screening and automatic digital audit trails — bolt on our Compliance &amp; AML module. Everything sits on one unified platform.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Which CRMs and systems do you integrate with?</summary>
+        <div class="faq-body">Out-of-the-box integrations with HubSpot, Salesforce, Microsoft Dynamics, Zoho, Pipedrive and Sage Accounting — so credit signals appear directly inside the systems your sales, credit and finance teams already use.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How does pricing work?</summary>
+        <div class="faq-body">Annual SaaS subscription, scoped to your portfolio and use cases (credit monitoring, KYB, AML, IDV, B2B data). We'll provide a tailored quote on the discovery call based on the size of your customer book and the workflows you want to cover.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Is Red Flag Alert ISO certified?</summary>
+        <div class="faq-body">Yes — we hold ISO 27001 (information security) and ISO 9001 (quality management). Your data is held to enterprise-grade security and process standards.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BOTTOM CTA / FULL FORM ===================== -->
+<section class="cta" id="talk-to-expert-full">
+  <div class="container">
+    <div class="cta-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Talk to an expert</span>
+        <h2>See your exposure on a <span class="accent">live ledger</span> — in 20 minutes.</h2>
+        <p class="lead">
+          Bring your top 3 customers or suppliers. We'll show you their live Red Flag Alert risk profile, model what monitoring would have caught over the last 12 months, and quantify your exposure in pounds and weeks.
+        </p>
+        <ul class="cta-bullets">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> 20-minute working demo on your real accounts</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> Exposure modelled to your sector and ledger size</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> Scoped quote and implementation plan in writing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> ISO 27001 &amp; ISO 9001 certified · No commitment</li>
+        </ul>
+      </div>
+
+      <form class="form-card" name="rfa-credit-full" method="POST" action="#"
+            onsubmit="event.preventDefault(); document.getElementById('form-thanks').style.display='block'; this.style.display='none';">
+
+        <div class="form-team-trust" style="background: var(--cream); margin-bottom: 18px;">
+          <div class="stack">
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fd8bb900a3e8dcf44_richard-west-headshot.avif" alt="Richard West" />
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69f9b44fbb72dcbb07b648cc_marc-williams-headshot.avif" alt="Marc Williams" />
+            <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/69fb174cf58eb749c56809c0_mark-halstead-headshot.avif" alt="Mark Halstead" />
+          </div>
+          <div class="copy"><strong>Real people, not a chatbot.</strong> You'll hear back within one business day.</div>
+        </div>
+
+        <h3>Talk to an expert today</h3>
+        <p class="form-sub">All fields marked with an asterisk (*) are required.</p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="firstName">First Name*</label>
+            <input type="text" id="firstName" name="firstName" required autocomplete="given-name" placeholder="Jane" />
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name*</label>
+            <input type="text" id="lastName" name="lastName" required autocomplete="family-name" placeholder="Smith" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="company">Company Name*</label>
+            <input type="text" id="company" name="company" required autocomplete="organization" placeholder="Company Name" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number*</label>
+            <div class="phone-group">
+              <select id="phone-country" name="phoneCountry" required>
+                <option value="+44">UK +44</option>
+                <option value="+1">US +1</option>
+                <option value="+353">IE +353</option>
+                <option value="+33">FR +33</option>
+                <option value="+49">DE +49</option>
+                <option value="+34">ES +34</option>
+                <option value="+39">IT +39</option>
+                <option value="+31">NL +31</option>
+                <option value="+61">AU +61</option>
+                <option value="other">Other</option>
+              </select>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="7700 900000" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane.smith@company.com" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Talk to an expert →</button>
+        <div class="form-fine">By submitting you agree to our <a href="https://www.redflagalert.com/privacy-policy">Privacy Policy</a>. We never share your data.</div>
+      </form>
+
+      <div id="form-thanks" style="display:none; grid-column: 2 / 3; background: var(--white); border-radius: 20px; padding: 48px 36px; text-align: center; box-shadow: var(--shadow-lg);">
+        <div style="width: 64px; height: 64px; background: var(--red); border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" width="32" height="32"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 style="color: var(--ink); margin-bottom: 10px;">Thanks — request received.</h3>
+        <p>A Red Flag Alert specialist will be in touch within one business day to schedule your 20-minute live walkthrough.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#" class="logo" aria-label="Red Flag Alert">
+        <img src="https://cdn.prod.website-files.com/67a4c861c36a0d39ecd11030/67ab7c5d1af0141539d118ec_rfa-logo-inline-colour-dark-RGB.svg" alt="Red Flag Alert" />
+      </a>
+      <div class="links">
+        <a href="https://www.redflagalert.com/solutions/credit-risk">Credit Risk</a>
+        <a href="https://www.redflagalert.com/solutions/compliance">Compliance &amp; AML</a>
+        <a href="https://www.redflagalert.com/solutions/customer-onboarding">Customer Onboarding</a>
+        <a href="https://www.redflagalert.com/solutions/customer-acquisition">B2B Data</a>
+        <a href="https://www.redflagalert.com/privacy-policy">Privacy Policy</a>
+      </div>
+      <div class="certs">
+        <span class="cert-pill">ISO 27001</span>
+        <span class="cert-pill">ISO 9001</span>
+      </div>
+      <div class="copy">© 2026 Red Flag Alert. Make smarter credit decisions.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
